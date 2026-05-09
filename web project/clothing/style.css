@@ -1,0 +1,258 @@
+/* =======================
+RESET & BASE STYLES
+======================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f0f0f;
+color:#fff;
+line-height:1.6;
+}
+
+/* =======================
+NAVBAR
+======================= */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#111;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#ff3c78;
+letter-spacing:1px;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#fff;
+transition:0.3s;
+font-weight:500;
+}
+
+.nav-links a:hover{
+color:#ff3c78;
+}
+
+/* =======================
+HERO SECTION
+======================= */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+
+background:linear-gradient(45deg,#ff3c78,#6a11cb);
+padding:20px;
+}
+
+.hero-content h1{
+font-size:60px;
+animation:fadeIn 1s ease-in-out;
+}
+
+.hero-content p{
+margin:15px 0;
+font-size:18px;
+opacity:0.9;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* =======================
+BUTTON
+======================= */
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#000;
+color:#fff;
+text-decoration:none;
+border-radius:5px;
+margin-top:10px;
+transition:0.3s;
+border:1px solid transparent;
+}
+
+.btn:hover{
+background:#ff3c78;
+transform:scale(1.05);
+}
+
+/* =======================
+SECTION TITLE
+======================= */
+
+.section-title{
+text-align:center;
+font-size:35px;
+margin:50px 0 30px;
+color:#ff3c78;
+}
+
+/* =======================
+GRID LAYOUT
+======================= */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:20px 8%;
+}
+
+/* =======================
+CARDS
+======================= */
+
+.card{
+background:#1a1a1a;
+padding:20px;
+border-radius:12px;
+text-align:center;
+transition:0.3s;
+box-shadow:0 0 10px rgba(255,60,120,0.1);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px rgba(255,60,120,0.4);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+/* =======================
+ABOUT SECTION
+======================= */
+
+.about-preview{
+text-align:center;
+padding:60px 8%;
+background:#111;
+}
+
+.about-preview p{
+max-width:700px;
+margin:0 auto 30px;
+opacity:0.9;
+}
+
+/* =======================
+CONTACT SECTION
+======================= */
+
+.contact{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+padding:40px 8%;
+}
+
+.form input,
+.form textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+outline:none;
+border-radius:5px;
+background:#1a1a1a;
+color:#fff;
+border:1px solid #333;
+}
+
+.form textarea{
+resize:none;
+height:120px;
+}
+
+button{
+padding:12px 20px;
+background:#ff3c78;
+border:none;
+color:#fff;
+cursor:pointer;
+border-radius:5px;
+transition:0.3s;
+}
+
+button:hover{
+background:#6a11cb;
+transform:scale(1.05);
+}
+
+.info{
+background:#1a1a1a;
+padding:20px;
+border-radius:10px;
+}
+
+/* =======================
+FOOTER
+======================= */
+
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+margin-top:40px;
+border-top:1px solid #222;
+}
+
+/* =======================
+RESPONSIVE DESIGN
+======================= */
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:35px;
+}
+
+.navbar{
+flex-direction:column;
+gap:10px;
+}
+
+.contact{
+grid-template-columns:1fr;
+}
+
+.section-title{
+font-size:26px;
+}
+
+}
